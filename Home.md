@@ -1,10 +1,16 @@
 <html>
   <head>
-    <link href="style.css" rel="stylesheet">
+    <style>
+h1 {text-align:center;}
+p {text-align:center;}
+</style>
   </head>
   <body>
     
-<p style="position: center;"><h1> Pharrell's Group - Project TC's</h1><p>
+
+<h1>Pharrell's Group - Project TC's</h1>
+
+
   </body>
 </html>
 
